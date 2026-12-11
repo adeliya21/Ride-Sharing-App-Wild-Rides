@@ -1,0 +1,12 @@
+version: 1
+
+frontend:
+  phases:
+    build:
+      commands:
+        - echo "No frontend build required - deploying static files"
+
+  artifacts:
+    baseDirectory: .
+    files:
+      - '**/*'
