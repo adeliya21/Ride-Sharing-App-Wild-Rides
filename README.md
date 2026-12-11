@@ -2,17 +2,13 @@
 
 A full end-to-end, serverless ride-sharing web application ("Wild Rydes") built using 7 AWS cloud services. The application enables users to register and authenticate, view an interactive map interface, request unicorn ride dispatches to specified locations, store ride transactions in a NoSQL database, and deploy updates automatically via a continuous integration and continuous deployment (CI/CD) pipeline.
 
-*Cloud Services:* AWS Amplify, Amazon Cognito, Amazon API Gateway, AWS Lambda (Node.js 20), Amazon DynamoDB, AWS IAM, Amazon CloudWatch.
+**Cloud Services:** AWS Amplify, Amazon Cognito, Amazon API Gateway, AWS Lambda (Node.js 20), Amazon DynamoDB, AWS IAM, Amazon CloudWatch.
 
-*DevOps & Web Frontend:* GitHub (CI/CD Integration), HTML5/CSS3, JavaScript (REST API Integration), JSON Web Tokens (JWT).
+**DevOps & Web Frontend:** GitHub (CI/CD Integration), HTML5/CSS3, JavaScript (REST API Integration), JSON Web Tokens (JWT).
 
 ---
 
 ## 1. System Architecture & AWS Services
-
-The application leverages a completely serverless infrastructure, eliminating the need to provision, manage, or patch virtual servers. Every component scales automatically from zero to meet demand.
-
-### Technical Workflow
 
 ![WildRydeArchitechture](./images/WildRydesArchitechture.png)
 
