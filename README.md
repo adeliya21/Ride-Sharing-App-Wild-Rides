@@ -14,26 +14,7 @@ The application leverages a completely serverless infrastructure, eliminating th
 
 ### Technical Workflow
 
-1. **Static Content Hosting & Delivery**: AWS Amplify serves static frontend web assets (HTML, CSS, JavaScript, and map interface) directly from a linked GitHub repository branch.
-2. **User Authentication & Identity**: Users register and log in via Amazon Cognito. Upon successful authentication, Cognito issues JSON Web Tokens (JWT) to authorize downstream API calls.
-3. **API Gateway & Authorization**: Interactive map requests trigger an HTTPS POST request to Amazon API Gateway (`/ride`). A custom Cognito Authorizer verifies the JWT header before invoking backend logic.
-4. **Serverless Business Logic**: AWS Lambda executes Node.js 20 logic to parse request coordinates, select an available unicorn from the fleet, and calculate dispatch details.
-5. **NoSQL Persistence**: AWS Lambda writes transaction details into an Amazon DynamoDB table using an IAM execution role scoped specifically to the table ARN.
-6. **Logging & Diagnostics**: Amazon CloudWatch captures execution logs and error metrics for monitoring and debugging.
-
-### Core Services Matrix
-
-| AWS Service | Functional Role in Architecture |
-| :--- | :--- |
-| **AWS Amplify** | Hosts the static frontend web assets and manages the automated CI/CD deployment pipeline connected to GitHub. |
-| **Amazon Cognito** | Provides secure user identity management, registration, email verification, and issues JSON Web Tokens (JWT) for API authorization. |
-| **Amazon API Gateway** | Exposes a RESTful API endpoint (`/ride`), enforces CORS, and validates incoming JWT tokens using a custom Cognito Authorizer. |
-| **AWS Lambda** | Executes serverless backend business logic in Node.js 20, processing pickup coordinates, matching fleet unicorns, and writing ride records. |
-| **Amazon DynamoDB** | Offers single-digit millisecond NoSQL storage for ride transactional data indexed by a unique `rideId` partition key. |
-| **AWS IAM** | Governs cloud security by enforcing least-privilege execution policies, restricting Lambda write access specifically to the DynamoDB table ARN. |
-| **Amazon CloudWatch** | Monitors application performance and captures execution logs for the serverless Lambda function. |
-
----
+![WildRydeArchitechture](./images/WildRydesArchitechture.png)
 
 ## 2. Application Features
 
