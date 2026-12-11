@@ -6,6 +6,8 @@ A full end-to-end, serverless ride-sharing web application ("Wild Rydes") built 
 
 **DevOps & Web Frontend:** GitHub (CI/CD Integration), HTML5/CSS3, JavaScript (REST API Integration), JSON Web Tokens (JWT).
 
+**Website Live Link:** https://ride-sharing-app-wild-rydes.amplify.app/
+
 ---
 
 ## 1. System Architecture & AWS Services
